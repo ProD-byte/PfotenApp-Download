@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="pfoten.png" width="96" alt="Pfoten App"></p>
+<p align="center"><img src="pfoten.png" width="96" alt="Pfoten App"></p>
 
 # 🐾 Pfoten App – Download
 
@@ -7,7 +7,7 @@ Word-, PDF- und Excel-Dateien. **Läuft ohne Microsoft Office, ohne Python und o
 
 ## ⬇️ Herunterladen
 
-**[PfotenApp-Setup-1.0.0.exe herunterladen](https://github.com/ProD-byte/PfotenApp-Download/releases/latest/download/PfotenApp-Setup-1.0.0.exe)** (Windows 10/11, 64 Bit, ca. 130 MB)
+**[PfotenApp-Setup.exe herunterladen](https://github.com/ProD-byte/PfotenApp-Download/releases/latest/download/PfotenApp-Setup.exe)** (Windows 10/11, 64 Bit, ca. 130 MB)
 
 Alle Versionen: [Releases](https://github.com/ProD-byte/PfotenApp-Download/releases)
 
@@ -21,6 +21,12 @@ Alle Versionen: [Releases](https://github.com/ProD-byte/PfotenApp-Download/relea
 
 Die eigenen Daten (Hunde, Fotos, Vorlagen) liegen in **Dokumente\Pfoten App** und bleiben bei Updates und
 bei einer Deinstallation erhalten. Deinstallieren: Windows-Einstellungen → Apps → „Pfoten App“.
+
+## Updates
+
+Ab Version 1.1.0 aktualisiert sich die App selbst: Beim Start erscheint ein Hinweis, wenn es eine neue Version
+gibt – ein Klick auf „Jetzt aktualisieren“ genügt. Wer noch Version 1.0.0 hat, installiert einmal die neue
+Version über den Download oben (die Daten bleiben erhalten).
 
 ## Was die App kann
 
